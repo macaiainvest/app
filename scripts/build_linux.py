@@ -117,7 +117,16 @@ def main() -> int:
     if repo_dir.exists():
         shutil.rmtree(repo_dir)
 
-    run(["flatpak-builder", "--force-clean", "--repo=" + str(repo_dir), "build/flatpak-build", str(manifest)])
+    run(
+        [
+            "flatpak-builder",
+            "--force-clean",
+            "--default-branch=stable",
+            "--repo=" + str(repo_dir),
+            "build/flatpak-build",
+            str(manifest),
+        ]
+    )
     result = subprocess.run(
         ["flatpak", "build-bundle", str(repo_dir), str(output), "com.macaiainvest.MacaiaInvest", "stable"],
         cwd=PROJECT_ROOT,
