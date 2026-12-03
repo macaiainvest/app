@@ -1,0 +1,15 @@
+PyQt6==6.11.0
+requests==2.34.2
+pandas==3.0.5
+numpy==1.26.4
+matplotlib==3.11.1
+plotly==6.9.0
+python-dotenv==1.2.2
+yfinance==1.5.2
+statsmodels==0.14.6
+prophet==1.1.5
+tensorflow==2.16.1
+xgboost==3.4.0
+scikit-learn==1.9.0
+nashpy==0.0.43
+arch==8.0.0

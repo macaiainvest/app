@@ -1,0 +1,79 @@
+name: Build and publish release packages
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build Windows executable
+        shell: pwsh
+        run: .\build.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MacaiaInvest-windows
+          path: download/MacaiaInvest.exe
+
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python3 -m pip install -r requirements.txt pyinstaller
+      - name: Build macOS DMG
+        run: python3 scripts/build_macos.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MacaiaInvest-macos
+          path: download/MacaiaInvest.dmg
+
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install packaging tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y flatpak flatpak-builder
+          sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          sudo flatpak install -y flathub org.freedesktop.Platform//24.08 org.freedesktop.Sdk//24.08
+      - name: Install dependencies
+        run: python3 -m pip install -r requirements.txt pyinstaller
+      - name: Build Linux Flatpak
+        run: python3 scripts/build_linux.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MacaiaInvest-linux
+          path: download/MacaiaInvest-x86_64.flatpak
+
+  publish:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [windows, macos, linux]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: release
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            release/MacaiaInvest-windows/MacaiaInvest.exe
+            release/MacaiaInvest-macos/MacaiaInvest.dmg
+            release/MacaiaInvest-linux/MacaiaInvest-x86_64.flatpak

@@ -1,0 +1,145 @@
+symbol,name,category
+AAPL,Apple Inc.,Azioni
+MSFT,Microsoft Corporation,Azioni
+GOOGL,Alphabet Inc. Class A,Azioni
+GOOG,Alphabet Inc. Class C,Azioni
+AMZN,Amazon.com Inc.,Azioni
+NVDA,NVIDIA Corporation,Azioni
+META,Meta Platforms Inc.,Azioni
+TSLA,Tesla Inc.,Azioni
+BRK-B,Berkshire Hathaway Inc.,Azioni
+AVGO,Broadcom Inc.,Azioni
+JPM,JPMorgan Chase & Co.,Azioni
+V,Visa Inc.,Azioni
+MA,Mastercard Inc.,Azioni
+UNH,UnitedHealth Group Inc.,Azioni
+HD,Home Depot Inc.,Azioni
+PG,Procter & Gamble Co.,Azioni
+XOM,Exxon Mobil Corporation,Azioni
+COST,Costco Wholesale Corporation,Azioni
+JNJ,Johnson & Johnson,Azioni
+ABBV,AbbVie Inc.,Azioni
+BAC,Bank of America Corporation,Azioni
+KO,Coca-Cola Co.,Azioni
+PEP,PepsiCo Inc.,Azioni
+MRK,Merck & Co. Inc.,Azioni
+ADBE,Adobe Inc.,Azioni
+CSCO,Cisco Systems Inc.,Azioni
+CRM,Salesforce Inc.,Azioni
+NFLX,Netflix Inc.,Azioni
+ACN,Accenture plc,Azioni
+TMO,Thermo Fisher Scientific Inc.,Azioni
+ABT,Abbott Laboratories,Azioni
+LIN,Linde plc,Azioni
+DHR,Danaher Corporation,Azioni
+MCD,McDonald's Corp.,Azioni
+WMT,Walmart Inc.,Azioni
+DIS,Walt Disney Co.,Azioni
+INTC,Intel Corporation,Azioni
+AMD,Advanced Micro Devices Inc.,Azioni
+QCOM,Qualcomm Inc.,Azioni
+TXN,Texas Instruments Inc.,Azioni
+NKE,Nike Inc.,Azioni
+PM,Philip Morris International,Azioni
+UPS,United Parcel Service Inc.,Azioni
+IBM,International Business Machines,Azioni
+CAT,Caterpillar Inc.,Azioni
+GE,General Electric Co.,Azioni
+HON,Honeywell International Inc.,Azioni
+SBUX,Starbucks Corp.,Azioni
+LOW,Lowe's Companies Inc.,Azioni
+BA,Boeing Co.,Azioni
+GS,Goldman Sachs Group Inc.,Azioni
+MS,Morgan Stanley,Azioni
+AXP,American Express Co.,Azioni
+SPGI,S&P Global Inc.,Azioni
+BLK,BlackRock Inc.,Azioni
+T,AT&T Inc.,Azioni
+VZ,Verizon Communications Inc.,Azioni
+CVX,Chevron Corporation,Azioni
+COP,ConocoPhillips,Azioni
+ORCL,Oracle Corporation,Azioni
+UBER,Uber Technologies Inc.,Azioni
+PYPL,PayPal Holdings Inc.,Azioni
+SHOP,Shopify Inc.,Azioni
+NOW,ServiceNow Inc.,Azioni
+INTU,Intuit Inc.,Azioni
+AMAT,Applied Materials Inc.,Azioni
+BKNG,Booking Holdings Inc.,Azioni
+DE,Deere & Company,Azioni
+LMT,Lockheed Martin Corp.,Azioni
+RTX,RTX Corporation,Azioni
+SPOT,Spotify Technology S.A.,Azioni
+SNOW,Snowflake Inc.,Azioni
+XYZ,Block Inc.,Azioni
+ASML,ASML Holding N.V.,Azioni
+SAP,SAP SE,Azioni
+NVO,Novo Nordisk A/S,Azioni
+TM,Toyota Motor Corp.,Azioni
+BABA,Alibaba Group Holding Ltd.,Azioni
+TSM,Taiwan Semiconductor Manufacturing,Azioni
+ENI.MI,Eni S.p.A.,Azioni
+ISP.MI,Intesa Sanpaolo S.p.A.,Azioni
+UCG.MI,UniCredit S.p.A.,Azioni
+ENEL.MI,Enel S.p.A.,Azioni
+STLAM.MI,Stellantis N.V.,Azioni
+RACE.MI,Ferrari N.V.,Azioni
+G.MI,Assicurazioni Generali S.p.A.,Azioni
+MB.MI,Mediobanca S.p.A.,Azioni
+TIT.MI,Telecom Italia S.p.A.,Azioni
+SRG.MI,Snam S.p.A.,Azioni
+MC.PA,LVMH Moet Hennessy Louis Vuitton,Azioni
+OR.PA,L'Oreal S.A.,Azioni
+TTE.PA,TotalEnergies SE,Azioni
+SAN.PA,Sanofi S.A.,Azioni
+AI.PA,Air Liquide S.A.,Azioni
+BNP.PA,BNP Paribas S.A.,Azioni
+AIR.PA,Airbus SE,Azioni
+SIE.DE,Siemens AG,Azioni
+SAP.DE,SAP SE (XETRA),Azioni
+ALV.DE,Allianz SE,Azioni
+DTE.DE,Deutsche Telekom AG,Azioni
+VOW3.DE,Volkswagen AG,Azioni
+BAS.DE,BASF SE,Azioni
+BAYN.DE,Bayer AG,Azioni
+HSBA.L,HSBC Holdings plc,Azioni
+AZN.L,AstraZeneca plc,Azioni
+ULVR.L,Unilever plc,Azioni
+BP.L,BP plc,Azioni
+SHEL.L,Shell plc,Azioni
+GSK.L,GSK plc,Azioni
+RIO.L,Rio Tinto plc,Azioni
+^GSPC,S&P 500 Index,Indici
+^DJI,Dow Jones Industrial Average,Indici
+^IXIC,NASDAQ Composite,Indici
+^NDX,NASDAQ 100,Indici
+^RUT,Russell 2000,Indici
+FTSEMIB.MI,FTSE MIB Index,Indici
+^STOXX50E,Euro Stoxx 50,Indici
+^FCHI,CAC 40,Indici
+^GDAXI,DAX Performance Index,Indici
+^FTSE,FTSE 100 Index,Indici
+^N225,Nikkei 225,Indici
+^HSI,Hang Seng Index,Indici
+GC=F,Oro (Gold Futures),Commodities
+SI=F,Argento (Silver Futures),Commodities
+CL=F,Petrolio WTI (Crude Oil),Commodities
+BZ=F,Petrolio Brent,Commodities
+NG=F,Gas Naturale,Commodities
+ZC=F,Grano (Corn Futures),Commodities
+ZW=F,Frumento (Wheat Futures),Commodities
+ZS=F,Soia (Soybean Futures),Commodities
+HG=F,Rame (Copper Futures),Commodities
+PL=F,Platino (Platinum Futures),Commodities
+BTC-USD,Bitcoin,Criptovalute
+ETH-USD,Ethereum,Criptovalute
+BNB-USD,Binance Coin,Criptovalute
+XRP-USD,Ripple,Criptovalute
+ADA-USD,Cardano,Criptovalute
+SOL-USD,Solana,Criptovalute
+DOGE-USD,Dogecoin,Criptovalute
+DOT-USD,Polkadot,Criptovalute
+MATIC-USD,Polygon,Criptovalute
+LTC-USD,Litecoin,Criptovalute
+AVAX-USD,Avalanche,Criptovalute
+LINK-USD,Chainlink,Criptovalute
