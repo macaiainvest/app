@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://macaiainvest.github.io/MacaiaInvest-app/sitemap.xml
+Sitemap: https://macaiainvest.github.io/app/sitemap.xml

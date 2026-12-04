@@ -2,24 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://macaiainvest.github.io/MacaiaInvest-app/it/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://macaiainvest.github.io/MacaiaInvest-app/it/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://macaiainvest.github.io/MacaiaInvest-app/en/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://macaiainvest.github.io/MacaiaInvest-app/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://macaiainvest.github.io/MacaiaInvest-app/"/>
+    <loc>https://macaiainvest.github.io/app/it/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://macaiainvest.github.io/app/it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macaiainvest.github.io/app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://macaiainvest.github.io/app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macaiainvest.github.io/app/"/>
   </url>
   <url>
-    <loc>https://macaiainvest.github.io/MacaiaInvest-app/en/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://macaiainvest.github.io/MacaiaInvest-app/it/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://macaiainvest.github.io/MacaiaInvest-app/en/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://macaiainvest.github.io/MacaiaInvest-app/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://macaiainvest.github.io/MacaiaInvest-app/"/>
+    <loc>https://macaiainvest.github.io/app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://macaiainvest.github.io/app/it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macaiainvest.github.io/app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://macaiainvest.github.io/app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macaiainvest.github.io/app/"/>
   </url>
   <url>
-    <loc>https://macaiainvest.github.io/MacaiaInvest-app/fr/</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://macaiainvest.github.io/MacaiaInvest-app/it/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://macaiainvest.github.io/MacaiaInvest-app/en/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://macaiainvest.github.io/MacaiaInvest-app/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://macaiainvest.github.io/MacaiaInvest-app/"/>
+    <loc>https://macaiainvest.github.io/app/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://macaiainvest.github.io/app/it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://macaiainvest.github.io/app/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://macaiainvest.github.io/app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://macaiainvest.github.io/app/"/>
   </url>
 </urlset>
